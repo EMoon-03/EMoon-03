@@ -212,13 +212,13 @@ Compared a **perceptron** and a **three-layer neural network built from scratch*
 
 Predicts Unsafe ratings on **53,501 NYC facade inspection filings from 15,795 buildings**, joining Department of Buildings filings with **PLUTO** building data and each building's earlier **ECB violations**. The train/test split is by building, so no building appears on both sides.
 
-**My part (1 of 4):** neural network, perceptron, AdaBoost, SHAP, and the cross-team model comparison.
+**My part (1 of 4):** XGBoost, neural network, perceptron, AdaBoost, SHAP, and the cross-team model comparison.
 
-- **Neural network:** 0.779 ROC AUC; of the 10% of filings it ranks riskiest, **77.6% were rated Unsafe**
-- **SHAP:** the filing's own fields carry 57% of the network's decisions, PLUTO 33%, and violations 9%
-- Hidden layers beat the linear perceptron baseline by **0.142 ROC AUC**, so the signal isn't linear
+- **XGBoost:** the team's best model at **0.824 ROC AUC** (Random Forest 0.816, neural network 0.779); of the 10% of filings it ranks riskiest, **85.5% were rated Unsafe**
+- **Exact SHAP** on all 10,706 test filings: prior inspection ratings matter most, and XGBoost leans on violation history twice as much as the neural network (17% vs 9%)
+- Adding PLUTO building data lifts every model; for XGBoost it goes from 0.759 to 0.817
 
-`Python` `scikit-learn` `pandas` `NumPy` `SHAP` `Matplotlib` `Jupyter`
+`Python` `XGBoost` `scikit-learn` `pandas` `NumPy` `SHAP` `Matplotlib` `Jupyter`
 
 <a href="https://github.com/EMoon-03/CS513_Final_Project"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=flat-square&logo=github&logoColor=white" /></a>
 
@@ -250,6 +250,8 @@ Predicts Unsafe ratings on **53,501 NYC facade inspection filings from 15,795 bu
 **🧠 Machine Learning & Data**<br>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/XGBoost-1F6FB2?style=flat-square" />
+<img src="https://img.shields.io/badge/SHAP-1F2937?style=flat-square" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
