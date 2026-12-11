@@ -2,13 +2,13 @@
 
 # Hey, I'm Eddie 👋
 
-### AI/ML Engineer · Data Engineering · Software Engineering
+### AI/ML Engineer · Data Engineering · Software Engineering · IT & Systems
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=14B8A6&center=true&vCenter=true&width=650&lines=Machine+Learning+%C2%B7+LLM+Apps+%C2%B7+Data+Pipelines+%C2%B7+Cloud;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+React+%C2%B7+AWS;MSCS+%40+Stevens+%C2%B7+AWS+Certified+AI+Practitioner" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=14B8A6&center=true&vCenter=true&width=650&lines=Machine+Learning+%C2%B7+LLM+Apps+%C2%B7+Data+Pipelines+%C2%B7+Cloud;Windows+%C2%B7+Windows+Server+%C2%B7+Linux+%C2%B7+Networking+%C2%B7+Security;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+React+%C2%B7+AWS;MSCS+%40+Stevens+%C2%B7+AWS+Certified+AI+Practitioner" alt="Typing SVG" />
 
 <br>
 
-<a href="https://www.linkedin.com/in/edward-moon-972007237"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/sungjune-moon-972007237"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:sungjune.moon@gmail.com"><img src="https://img.shields.io/badge/Gmail-0F766E?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/EMoon-03?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-0F766E?style=flat-square&logo=github&logoColor=white" /></a>
 
@@ -22,7 +22,9 @@ I'm a Rutgers Computer Science graduate, now an **MSCS student at Stevens Instit
 
 I like the part of ML that comes *after* the notebook: wrapping models in **APIs, CLIs, and full-stack apps** that people can actually run. Most of what I build is Python, with React and TypeScript when it needs a face.
 
-> 🎯 **Looking for:** internships and roles in **AI/ML engineering, data engineering, and software engineering**.
+I also like the systems side: getting software installed and running as a service on Linux and Windows, and keeping machines secure. I coach high school students for the **CyberPatriot** cyber defense competition, where they find and fix security weaknesses on Windows and Linux systems.
+
+> 🎯 **Looking for:** internships and roles in **AI/ML engineering, data engineering, software engineering, and IT**.
 
 ---
 
@@ -38,13 +40,15 @@ architecture: Python-first, full-stack capable
 training_data:
   - B.A. Computer Science · Rutgers University (2021–2025) · Dean's List ×4
   - M.S. Computer Science · Stevens Institute of Technology · ML & AI · GPA 3.83
-  - 6 months of live-debugging other people's code at the Rutgers CS help center
+  - 6 months of live-debugging other people's code (and lab computers) at the Rutgers CS help center
+  - Coaching CyberPatriot teams on Windows, Windows Server & Linux security (2026–present)
 
-fine_tuned_on: [FastAPI, React, TypeScript, scikit-learn, PyTorch, LLM APIs]
+fine_tuned_on: [FastAPI, React, TypeScript, scikit-learn, PyTorch, LLM APIs, PostgreSQL, Linux, Windows Server]
 
 intended_use:
   - Turning ML ideas into shippable services and tools
   - Backend APIs, data pipelines, developer CLIs
+  - Deploying, troubleshooting, and securing Windows & Linux systems
 
 out_of_scope:
   - Leaving a model in a Jupyter notebook forever
@@ -139,6 +143,30 @@ next_epoch:    GovSpend AI · ML + RAG over government spending data
 
 <a href="https://github.com/EMoon-03/One-Trip"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=for-the-badge&logo=github&logoColor=white" /></a>
 
+<br>
+
+### 📋 Job Tracker
+**Job Applications on a Kanban Board, Fed by Your Inbox** &nbsp;
+![Status](https://img.shields.io/badge/status-active-14B8A6?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-41-14B8A6?style=flat-square)
+
+*Replaced my Excel sheet. Runs quietly in the background on Linux or Windows and picks up recruiting emails from Gmail.*
+
+**Highlights**
+
+- ⚙️ **One-command install:** `jobtracker install` sets it up as a **systemd user service** on Linux or a **sign-in program** on Windows, with an app-launcher / Start-menu entry
+- 📬 **Gmail sync over IMAP:** a rule-based classifier spots confirmations, assessment invites, interview requests, and rejections; stage changes wait for approval
+- 🗃️ **Plain SQL underneath:** PostgreSQL with SQL migrations and a reporting view you can query from `psql`
+- ✅ **41 pytest tests** run against a real PostgreSQL database
+- 🌐 [Live demo](https://job-tracker-demo.onrender.com) on Render with invented sample data
+
+**Stack**
+- **Backend:** `Python` `FastAPI` `PostgreSQL` `psycopg 3` `IMAP`
+- **Frontend:** `JavaScript` `HTML` `CSS`
+- **Ops:** `systemd` `uv` `Windows` `Render` `pytest`
+
+<a href="https://github.com/EMoon-03/Job-Tracker"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=for-the-badge&logo=github&logoColor=white" /></a>
+
 ---
 
 ## 🧩 More Engineering Work
@@ -182,9 +210,14 @@ Compared a **perceptron** and a **three-layer neural network built from scratch*
 
 ## 🏫 Experience
 
+**🛡️ Cybersecurity Coach** · CyberPatriot Competition, High School Division &nbsp; <sub>Jun 2026 – Present</sub>
+- Coach high school students to find and fix security weaknesses on Windows 11, Windows Server 2022, and Linux (Ubuntu, Mint, Debian) systems.
+- Design practice questions and training materials on operating system security and Cisco Packet Tracer networking.
+
 **🧑‍🏫 Student Tutor** · Rutgers University CS Help Center &nbsp; <sub>Sept 2024 – Feb 2025</sub>
 - Helped students debug and understand assignments across introductory and core CS courses.
 - Explained programming concepts one-on-one, adapting to each student's level.
+- Troubleshot the Help Center's lab computers, resolving hardware and software issues.
 
 **🐍 Python Instructor & ACSL Coach**
 - Teach Python to students preparing for certification exams.
@@ -209,6 +242,18 @@ Compared a **perceptron** and a **three-layer neural network built from scratch*
 <img src="https://img.shields.io/badge/Anthropic_API-191919?style=flat-square&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/Google_Maps_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
 
+**🖥️ Systems, Networking & Security**<br>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
+<img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+<img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=white" />
+<img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
+<img src="https://img.shields.io/badge/systemd-1F2937?style=flat-square" />
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+
 **💻 Languages**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -218,6 +263,7 @@ Compared a **perceptron** and a **three-layer neural network built from scratch*
 **⚙️ Backend & Databases**<br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLModel-7E56C2?style=flat-square" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
@@ -254,9 +300,9 @@ Compared a **perceptron** and a **three-layer neural network built from scratch*
 
 ### 🤝 Let's Connect
 
-I'm always up for talking about ML in production, Python tooling, LLM apps, or whatever bug you're stuck on.
+I'm always up for talking about ML in production, Python tooling, LLM apps, Linux and Windows systems, or whatever bug you're stuck on.
 
-<a href="https://www.linkedin.com/in/edward-moon-972007237"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/sungjune-moon-972007237"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:sungjune.moon@gmail.com"><img src="https://img.shields.io/badge/Email-Reach_Out-0F766E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
