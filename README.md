@@ -204,6 +204,26 @@ Compared a **perceptron** and a **three-layer neural network built from scratch*
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🏙️ NYC Facade Safety Prediction
+**Which Building Inspections Come Back "Unsafe"?** &nbsp;<sub>Team project · CS 513 · Stevens</sub>
+
+Predicts Unsafe ratings on **53,501 NYC facade inspection filings from 15,795 buildings**, joining Department of Buildings filings with **PLUTO** building data and each building's earlier **ECB violations**. The train/test split is by building, so no building appears on both sides.
+
+**My part (1 of 4):** neural network, perceptron, AdaBoost, SHAP, and the cross-team model comparison.
+
+- **Neural network:** 0.779 ROC AUC; of the 10% of filings it ranks riskiest, **77.6% were rated Unsafe**
+- **SHAP:** filing history carries 57% of the network's decisions, PLUTO 33%, and violations 9%
+- Hidden layers beat the linear perceptron baseline by **0.142 ROC AUC**, so the signal isn't linear
+
+`Python` `scikit-learn` `pandas` `NumPy` `SHAP` `Matplotlib` `Jupyter`
+
+<a href="https://github.com/EMoon-03/CS513_Final_Project"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=flat-square&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
 </table>
 
 ---
