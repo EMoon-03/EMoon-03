@@ -215,7 +215,7 @@ Predicts Unsafe ratings on **53,501 NYC facade inspection filings from 15,795 bu
 **My part (1 of 4):** XGBoost, neural network, perceptron, AdaBoost, SHAP, and the cross-team model comparison.
 
 - **XGBoost:** the team's best model at **0.824 ROC AUC** (Random Forest 0.816, neural network 0.779); of the 10% of filings it ranks riskiest, **85.5% were rated Unsafe**
-- **Exact SHAP** on all 10,706 test filings: prior inspection ratings matter most, and XGBoost leans on violation history twice as much as the neural network (17% vs 9%)
+- **Exact SHAP** on all 10,706 test filings: prior inspection ratings matter most, and XGBoost leans on violation history nearly twice as much as the neural network (17% vs 9%)
 - Adding PLUTO building data lifts every model; for XGBoost it goes from 0.759 to 0.817
 
 `Python` `XGBoost` `scikit-learn` `pandas` `NumPy` `SHAP` `Matplotlib` `Jupyter`
