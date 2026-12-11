@@ -4,6 +4,8 @@
 
 ### AI/ML Engineer · Data Engineering · Software Engineering · IT & Systems
 
+**I build machine learning that runs outside the notebook, and the systems it runs on.**
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=14B8A6&center=true&vCenter=true&width=650&lines=Machine+Learning+%C2%B7+LLM+Apps+%C2%B7+Data+Pipelines+%C2%B7+Cloud;Windows+%C2%B7+Windows+Server+%C2%B7+Linux+%C2%B7+Networking+%C2%B7+Security;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+React+%C2%B7+AWS;MSCS+%40+Stevens+%C2%B7+AWS+Certified+AI+Practitioner" alt="Typing SVG" />
 
 <br>
@@ -18,13 +20,20 @@
 
 ## 👨‍💻 About Me
 
-I'm a Rutgers Computer Science graduate, now an **MSCS student at Stevens Institute of Technology** focusing on **machine learning and AI**.
+I'm an **MSCS student at Stevens Institute of Technology** (ML & AI, GPA 3.83) with a B.A. in Computer Science from Rutgers, based in northern New Jersey near NYC.
 
-I like the part of ML that comes *after* the notebook: wrapping models in **APIs, CLIs, and full-stack apps** that people can actually run. Most of what I build is Python, with React and TypeScript when it needs a face.
+I care about the part of ML that comes *after* the notebook: turning models into **APIs, CLIs, and full-stack apps** that people can actually run, test, and trust. Most of what I build is Python, with React and TypeScript when it needs a face.
 
-I also like the systems side: getting software installed and running as a service on Linux and Windows, and keeping machines secure. I coach high school students for the **CyberPatriot** cyber defense competition, where they find and fix security weaknesses on Windows and Linux systems.
+I'm just as comfortable on the systems side: installing software as a service on **Linux and Windows**, wiring it to email and databases, and keeping machines secure. I coach high school teams for the **CyberPatriot** cyber defense competition, where they find and fix security weaknesses on Windows, Windows Server, and Linux.
 
-> 🎯 **Looking for:** internships and roles in **AI/ML engineering, data engineering, software engineering, and IT**.
+### 🏆 Highlights
+
+- **0.824 ROC AUC with XGBoost**, the best of 11 models on 53,501 real NYC building-inspection filings (team project, CS 513)
+- **98% held-out accuracy** on a radio-signal classifier that says **"uncertain"** instead of guessing on signals it has never seen
+- **One-command install** of a FastAPI + PostgreSQL app as a background service on Linux (systemd) and Windows, with a [live demo](https://job-tracker-demo.onrender.com)
+- **AWS Certified AI Practitioner**
+
+> 🎯 **Open to:** internships and full-time roles in **AI/ML engineering, data engineering, software engineering, and IT**. The fastest way to reach me is [email](mailto:sungjune.moon@gmail.com).
 
 ---
 
@@ -34,7 +43,7 @@ I also like the systems side: getting software installed and running as a servic
 
 ```yaml
 model:        eddie-moon
-version:      v2026.10-beta          # stable release expected Dec 2027 (MSCS)
+version:      v2026.12-beta          # stable release expected Dec 2027 (MSCS)
 architecture: Python-first, full-stack capable
 
 training_data:
@@ -43,7 +52,7 @@ training_data:
   - 6 months of live-debugging other people's code (and lab computers) at the Rutgers CS help center
   - Coaching CyberPatriot teams on Windows, Windows Server & Linux security (2026–present)
 
-fine_tuned_on: [FastAPI, React, TypeScript, scikit-learn, PyTorch, LLM APIs, PostgreSQL, Linux, Windows Server]
+fine_tuned_on: [FastAPI, React, TypeScript, scikit-learn, XGBoost, PyTorch, LLM APIs, PostgreSQL, Linux, Windows Server]
 
 intended_use:
   - Turning ML ideas into shippable services and tools
@@ -57,8 +66,8 @@ known_limitations:
   - Will refactor your CLI into a plugin system
   - Caffeine-dependent (prior production deployment as a barista, 2025–2026)
 
-current_epoch: Iterating on SpectrumSense v2 and One Trip
-next_epoch:    GovSpend AI · ML + RAG over government spending data
+current_epoch: Job Tracker · NYC facade-safety models with XGBoost and SHAP
+next_epoch:    Aircraft-engine predictive maintenance (remaining useful life)
 ```
 
 ---
@@ -116,6 +125,32 @@ next_epoch:    GovSpend AI · ML + RAG over government spending data
 - **Testing & Ops:** `unittest` `httpx` `ESLint` `GitHub Actions` `Render`
 
 <a href="https://github.com/EMoon-03/spectrum_sense"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br>
+
+### 🏙️ NYC Facade Safety Prediction
+**Which NYC Building Inspections Come Back "Unsafe"?** &nbsp;
+![Team](https://img.shields.io/badge/team-4_people-14B8A6?style=flat-square)
+![ROC AUC](https://img.shields.io/badge/ROC_AUC-0.824-14B8A6?style=flat-square)
+
+*CS 513 team project at Stevens. Predicts Unsafe facade ratings from 53,501 NYC inspection filings across 15,795 buildings, joining Department of Buildings filings with PLUTO building data and each building's earlier violations.*
+
+**My part (1 of 4):** XGBoost, neural network, perceptron, AdaBoost, SHAP, and the cross-team model comparison.
+
+**Highlights**
+
+- 🏆 **Best model of the team's 11:** XGBoost reached **0.824 ROC AUC** on unseen buildings (Random Forest 0.816, neural network 0.779)
+- 🎯 **Useful as an inspection queue:** of the 10% of filings it ranks riskiest, **85.5% were rated Unsafe**
+- 🧱 **No leakage between buildings:** train/test split and 5-fold cross-validation are grouped by building
+- 🔍 **Exact SHAP on all 10,706 test filings:** prior inspection ratings matter most, and XGBoost leans on violation history nearly twice as much as the neural network (17% vs 9%)
+- 📈 Adding PLUTO building data lifts every model; for XGBoost from 0.759 to 0.817
+
+**Stack**
+- **ML:** `Python` `XGBoost` `scikit-learn` `SHAP` `imbalanced-learn`
+- **Data:** `pandas` `NumPy` `NYC Open Data` `PLUTO`
+- **Analysis:** `Jupyter` `Matplotlib` `unittest`
+
+<a href="https://github.com/EMoon-03/CS513_Final_Project"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br>
 
@@ -201,26 +236,6 @@ Compared a **perceptron** and a **three-layer neural network built from scratch*
 `Python` `NumPy` `PyTorch` `Matplotlib`
 
 <a href="https://github.com/EMoon-03/Face-and-Digit-Classification"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=flat-square&logo=github&logoColor=white" /></a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🏙️ NYC Facade Safety Prediction
-**Which Building Inspections Come Back "Unsafe"?** &nbsp;<sub>Team project · CS 513 · Stevens</sub>
-
-Predicts Unsafe ratings on **53,501 NYC facade inspection filings from 15,795 buildings**, joining Department of Buildings filings with **PLUTO** building data and each building's earlier **ECB violations**. The train/test split is by building, so no building appears on both sides.
-
-**My part (1 of 4):** XGBoost, neural network, perceptron, AdaBoost, SHAP, and the cross-team model comparison.
-
-- **XGBoost:** the team's best model at **0.824 ROC AUC** (Random Forest 0.816, neural network 0.779); of the 10% of filings it ranks riskiest, **85.5% were rated Unsafe**
-- **Exact SHAP** on all 10,706 test filings: prior inspection ratings matter most, and XGBoost leans on violation history nearly twice as much as the neural network (17% vs 9%)
-- Adding PLUTO building data lifts every model; for XGBoost it goes from 0.759 to 0.817
-
-`Python` `XGBoost` `scikit-learn` `pandas` `NumPy` `SHAP` `Matplotlib` `Jupyter`
-
-<a href="https://github.com/EMoon-03/CS513_Final_Project"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=flat-square&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
@@ -322,7 +337,7 @@ Predicts Unsafe ratings on **53,501 NYC facade inspection filings from 15,795 bu
 
 ### 🤝 Let's Connect
 
-I'm always up for talking about ML in production, Python tooling, LLM apps, Linux and Windows systems, or whatever bug you're stuck on.
+Hiring for ML, data, software, or IT? I'd love to hear about it. I'm also always up for talking about ML in production, Python tooling, LLM apps, Linux and Windows systems, or whatever bug you're stuck on.
 
 <a href="https://www.linkedin.com/in/sungjune-moon-972007237"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:sungjune.moon@gmail.com"><img src="https://img.shields.io/badge/Email-Reach_Out-0F766E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
