@@ -29,7 +29,7 @@ I'm just as comfortable on the systems side: installing software as a service on
 ### 🏆 Highlights
 
 - **0.824 ROC AUC with XGBoost**, the best of 11 models on 53,501 real NYC building-inspection filings (team project, CS 513)
-- **Radio-signal classifier** that's 100% accurate when it answers and says **"uncertain"** instead of guessing on signals it has never seen; extended to **7 signal types** with a whole-recording scanner
+- **Radio-signal classifier** trained only on simulated signals that names real satellite QPSK (**28 of 28** windows) and says **"uncertain"** instead of guessing on signals it has never seen; **7 signal types at 99.2%**, with a whole-recording scanner
 - **One-command install** of a FastAPI + PostgreSQL app as a background service on Linux (systemd) and Windows, with a [live demo](https://job-tracker-demo.onrender.com)
 - **AWS Certified AI Practitioner**
 
@@ -77,15 +77,18 @@ next_epoch:    Aircraft-engine predictive maintenance (remaining useful life)
 ### 📡 SpectrumSense
 **Signal Classifier That Knows When to Say "Uncertain"** &nbsp;
 ![Status](https://img.shields.io/badge/status-v2-14B8A6?style=flat-square)
-![Tests](https://img.shields.io/badge/tests-456-14B8A6?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-510-14B8A6?style=flat-square)
 
-*Simulates radio I/Q samples and classifies them as noise, BPSK, or QPSK in the app, and seven signal types (adding 8PSK, 16-QAM, AM, FM) in an extended model, with a scanner that turns a whole SDR recording into a timeline.*
+*Classifies radio I/Q samples as noise, BPSK, or QPSK in the app, and seven signal types (adding 8PSK, 16-QAM, AM, FM) in an extended model. It trains on simulated signals only, names a real satellite recording, and turns a whole SDR recording into a timeline.*
 
 **Highlights**
 
-- 🎯 **Abstains instead of guessing:** **100% accurate** on the held-out windows it answers, and it flags **every** unseen 8PSK and pure-tone probe as **"uncertain"** instead of mislabeling it
-- 📶 **Seven signal types:** extended model over noise, BPSK, QPSK, 8PSK, 16-QAM, AM and FM at **95.4% accuracy (98.9% when it answers)** across five seeds
-- ⚖️ **Measured model choice:** logistic regression matched boosted trees and a random forest on accuracy and was the most reliable when it answered, so the simpler, fully explainable model won
+- 🌍 **Simulated training, real signal:** trained on simulated signals only, it names **all 28** QPSK windows inside the packets of a real satellite recording (0 before), after measuring that a wandering carrier phase, more than pulse shape, was the gap
+- 🎯 **Abstains instead of guessing:** **99.7% accurate** on the held-out windows it answers, and it flags **every** unseen 8PSK and pure-tone probe at 5 and 10 dB as **"uncertain"** instead of mislabeling it
+- 📈 **A threshold you can defend:** detection curves show what each "uncertain" limit costs in declined known signals, including the model's weak spot, 16-QAM
+- ⏱️ **Measures the symbol rate itself:** 125.03 against a true 125 symbols per second on the real recording, then resamples in one click; never a wrong rate in its tests
+- 📶 **Seven signal types:** extended model over noise, BPSK, QPSK, 8PSK, 16-QAM, AM and FM at **99.2% accuracy (99.7% when it answers)** across five seeds
+- ⚖️ **Measured model choice:** logistic regression matched boosted trees and a random forest on accuracy and on reliability when it answers, so the simpler, fully explainable model won
 - 🛰️ **Whole-recording scanner:** classifies every window of an SDR file and reports a timeline of what was on the air, when, and how far above the noise floor
 - 📻 Analyze your **own SDR recordings** (SigMF, raw, WAV, CSV), tested against a **real satellite QPSK recording** (CC BY 4.0), with a tool to train on labeled real data using a split in time
 - 🔗 **Typed API contract:** frontend types generated from FastAPI's OpenAPI schema
@@ -97,6 +100,9 @@ next_epoch:    Aircraft-engine predictive maintenance (remaining useful life)
 
 ```text
    Simulated or uploaded I/Q
+               │
+               ▼
+ Measure symbol rate, resample
                │
                ▼
       Feature extraction
@@ -126,7 +132,7 @@ next_epoch:    Aircraft-engine predictive maintenance (remaining useful life)
 - **Frontend:** `TypeScript` `Next.js 16` `React 19` `Tailwind CSS 4` `Recharts` `openapi-typescript`
 - **Testing & Ops:** `unittest` `httpx` `ESLint` `GitHub Actions` `Render`
 
-<a href="https://github.com/EMoon-03/spectrum_sense"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/EMoon-03/Spectrum-Sense"><img src="https://img.shields.io/badge/View_Repo-1F2937?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br>
 
